@@ -1,12 +1,105 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Micro2Macro Wiki</span></h1><p class="isSelectedEnd"><span>This is the Micro2Macro wiki. Here you will find the details behind every stage of the product development cycle, including sprints, technical decisions, architecture, systems, programming languages, frameworks, and the history of how the product was developed.</span></p><p class="isSelectedEnd"><span>The project will be built using the </span><strong><span>SCRUM methodology</span></strong><span>.</span></p><p class="isSelectedEnd"><span>The </span><strong><span>MVP will be completed by Sprint 4</span></strong><span>, starting from Sprint 0.</span></p><div contenteditable="false"><hr></div><h1><span>1. Project Overview</span></h1><h2><span>1.1 Project Vision</span></h2><blockquote><p class="isSelectedEnd"><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Describe the long-term vision of Micro2Macro.]</span></span></p></blockquote><h2><span>1.2 Problem Statement</span></h2><blockquote><p class="isSelectedEnd"><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Describe the problem Micro2Macro is intended to solve.]</span></span></p></blockquote><h2><span>1.3 Target Market</span></h2><blockquote><p class="isSelectedEnd"><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Describe the type of businesses Micro2Macro is designed for.]</span></span></p></blockquote><h2><span>1.4 Target Users</span></h2><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[User type]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[User type]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[User type]</span></span></li></ul><h2><span>1.5 Value Proposition</span></h2><blockquote><p class="isSelectedEnd"><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Explain why a business would use Micro2Macro instead of its current solution.]</span></span></p></blockquote><h2><span>1.6 Business Model</span></h2><blockquote><p class="isSelectedEnd"><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Describe the SaaS business model.]</span></span></p></blockquote><h2><span>1.7 Project Objectives</span></h2><h3><span>Business Objectives</span></h3><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Objective]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Objective]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Objective]</span></span></li></ul><h3><span>Technical Objectives</span></h3><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Objective]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Objective]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Objective]</span></span></li></ul><h3><span>Learning Objectives</span></h3><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Skill / technology]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Skill / technology]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Skill / technology]</span></span></li></ul><div contenteditable="false"><hr></div><h1><span>2. Product Requirements</span></h1><h2><span>2.1 Functional Requirements</span></h2><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Requirement]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Requirement]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Requirement]</span></span></li></ul><h2><span>2.2 Non-Functional Requirements</span></h2><ul data-spread="false"><li><span>Performance</span></li><li><span>Scalability</span></li><li><span>Security</span></li><li><span>Availability</span></li><li><span>Maintainability</span></li><li><span>Reliability</span></li><li><span>Observability</span></li></ul><blockquote><p class="isSelectedEnd"><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Define measurable requirements where possible.]</span></span></p></blockquote><h2><span>2.3 User Roles</span></h2>
-Role | Description | Permissions
--- | -- | --
-[Role] | [Description] | [Permissions]
-[Role] | [Description] | [Permissions]
-[Role] | [Description] | [Permissions]
+# Micro2Macro
 
-<div contenteditable="false"><hr></div><h1><span>25. References</span></h1><h2><span>Technical References</span></h2><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Book / Documentation / Paper]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Book / Documentation / Paper]</span></span></li></ul><h2><span>Business References</span></h2><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Source]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Source]</span></span></li></ul><h2><span>Architecture References</span></h2><ul data-spread="false"><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Source]</span></span></li><li><span><span data-placeholder-token="true" class="text-token-text-primary cursor-text rounded-sm">[Source]</span></span></li></ul><!--EndFragment-->
-</body>
-</html>
+Micro2Macro is a SaaS platform designed to help microenterprises manage their sales, customers, inventory, production, and logistics.
+
+The platform aims to reduce manual administrative work by integrating business operations with existing digital catalogs and communication channels.
+
+## Project Status
+
+**Current Stage:** Sprint 0  
+**MVP Target:** Sprint 4  
+**Development Methodology:** SCRUM
+
+---
+
+## Documentation
+
+### Project
+
+- [Vision](Project/Vision)
+- [Requirements](Project/Requirements)
+- [Domain Model](Project/Domain)
+
+### Architecture
+
+- [Architecture Overview](Architecture/Overview)
+- [Architecture Decision Records](Architecture/ADRs)
+- [Database](Architecture/Database)
+- [API](Architecture/API)
+
+### Engineering
+
+- [Security](Engineering/Security)
+- [Testing](Engineering/Testing)
+- [Performance](Engineering/Performance)
+- [Infrastructure](Engineering/Infrastructure)
+
+### AI
+
+- [AI Architecture](AI/Architecture)
+- [AI Agents](AI/Agents)
+- [AI Evaluation](AI/Evaluation)
+
+### Development
+
+- [Sprint 0](Development/Sprint-0)
+- [Sprint 1](Development/Sprint-1)
+- [Sprint 2](Development/Sprint-2)
+- [Sprint 3](Development/Sprint-3)
+- [Sprint 4 — MVP](Development/Sprint-4)
+
+### Experiments
+
+- [Technical Experiments](Experiments/Index)
+
+---
+
+## Project Philosophy
+
+Micro2Macro is being developed with two primary objectives:
+
+1. Build a useful product that can potentially be commercialized.
+2. Use the product as a practical environment for developing advanced software engineering skills.
+
+The technical complexity of the system will increase progressively according to actual requirements rather than introducing technologies without a clear purpose.
+
+---
+
+## Technical Focus
+
+The project will explore:
+
+- Backend engineering
+- API design
+- Relational databases
+- Multi-tenancy
+- Authentication and authorization
+- Asynchronous processing
+- Real-time communication
+- Software architecture
+- Infrastructure
+- Security
+- Testing
+- Performance and scalability
+- LLM integration
+- AI agents
+- System observability
+
+---
+
+## Development History
+
+The Wiki serves as a permanent record of the project's development.
+
+Each sprint documents:
+
+- Objectives
+- Requirements
+- Implementation
+- Technical decisions
+- Problems
+- Solutions
+- Experiments
+- Lessons learned
+
+The objective is not only to document what was built, but also to document **why it was built that way**.
