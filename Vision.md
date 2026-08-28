@@ -1,6 +1,3 @@
-# Project Vision
-
-## Vision
 
 [Describe what Micro2Macro should become in the long term.]
 
